@@ -317,14 +317,10 @@
               <div class="arch-panel" id="arch-dropcart" hidden>
                 <div class="arch-flow" aria-label="DropCart checkout architecture flow">
                   <div class="arch-node">React + k6 Client</div>
-                  <span class="arch-arrow" aria-hidden="true">&rarr;</span>
                   <div class="arch-node">Spring Boot API<small>Idempotency Key</small></div>
-                  <span class="arch-arrow" aria-hidden="true">&rarr;</span>
                   <div class="arch-node">Redis<small>Cache &amp; TTL Hold</small></div>
-                  <span class="arch-arrow" aria-hidden="true">&rarr;</span>
-                  <div class="arch-node">PostgreSQL<small>Atomic Update / Lock</small></div>
-                  <span class="arch-arrow" aria-hidden="true">&rarr;</span>
-                  <div class="arch-node">Kafka<small>Async Order Events</small></div>
+                  <div class="arch-node">PostgreSQL<small>Atomic Lock</small></div>
+                  <div class="arch-node">Kafka<small>Async Orders</small></div>
                 </div>
               </div>
             </div>
@@ -412,15 +408,11 @@
 
               <div class="arch-panel" id="arch-rentwise" hidden>
                 <div class="arch-flow" aria-label="RentWise RAG and multi-tenant data flow">
-                  <div class="arch-node">React Client<small>Live SSE Updates</small></div>
-                  <span class="arch-arrow" aria-hidden="true">&rarr;</span>
-                  <div class="arch-node">Spring Boot + AI<small>RBAC &amp; RAG Chain</small></div>
-                  <span class="arch-arrow" aria-hidden="true">&rarr;</span>
+                  <div class="arch-node">React Client<small>Live SSE</small></div>
+                  <div class="arch-node">Spring Boot + AI<small>RBAC &amp; RAG</small></div>
                   <div class="arch-node">PostgreSQL<small>RLS + PostGIS</small></div>
-                  <span class="arch-arrow" aria-hidden="true">&rarr;</span>
-                  <div class="arch-node">pgvector<small>Semantic Retrieval</small></div>
-                  <span class="arch-arrow" aria-hidden="true">&rarr;</span>
-                  <div class="arch-node">Kafka &rarr; SSE<small>Workflow Stream</small></div>
+                  <div class="arch-node">pgvector<small>Embeddings</small></div>
+                  <div class="arch-node">Kafka &rarr; SSE<small>Event Stream</small></div>
                 </div>
               </div>
             </div>

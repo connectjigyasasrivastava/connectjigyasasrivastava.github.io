@@ -551,13 +551,13 @@ button {
 }
 
 .float-badge-top {
-  top: 22px;
-  right: -24px;
+  top: 14px;
+  right: -34px;
 }
 
 .float-badge-bottom {
-  bottom: 24px;
-  left: -26px;
+  bottom: 16px;
+  left: -34px;
 }
 
 .float-icon {
@@ -710,9 +710,10 @@ button {
   position: relative;
   background: var(--surface-soft);
   display: flex;
+  flex-direction: column;
   align-items: center;
   justify-content: center;
-  padding: 18px;
+  padding: 20px;
 }
 
 .project-dropcart .project-media {
@@ -756,25 +757,25 @@ button {
 
 .zoom-pill {
   position: absolute;
-  right: 12px;
-  bottom: 12px;
+  top: 10px;
+  right: 10px;
   display: inline-flex;
   align-items: center;
-  gap: 6px;
-  padding: 6px 12px;
+  gap: 5px;
+  padding: 5px 10px;
   border-radius: var(--radius-full);
-  background: rgba(15, 23, 42, 0.78);
+  background: rgba(15, 23, 42, 0.72);
   color: #ffffff;
-  font-size: 0.78rem;
+  font-size: 0.74rem;
   font-weight: 600;
   backdrop-filter: blur(8px);
-  opacity: 0.92;
+  opacity: 0.82;
   transition: opacity 0.2s ease, transform 0.2s ease;
 }
 
 .media-zoom-btn:hover .zoom-pill {
   opacity: 1;
-  transform: translateY(-2px);
+  transform: translateY(-1px);
 }
 
 .project-body {
@@ -912,46 +913,84 @@ button {
 /* Architecture Panel */
 .arch-panel {
   margin-top: 18px;
-  padding: 16px;
+  padding: 14px;
   border-radius: var(--radius-sm);
   background: var(--surface-soft);
   border: 1px dashed var(--border-strong);
 }
 
 .arch-flow {
-  display: flex;
-  flex-wrap: wrap;
-  align-items: center;
-  gap: 8px;
+  display: grid;
+  grid-template-columns: repeat(5, minmax(0, 1fr));
+  gap: 10px;
+  align-items: stretch;
+  counter-reset: arch-step;
 }
 
 .arch-node {
-  flex: 1 1 100px;
-  min-width: 96px;
-  padding: 9px 10px;
-  border-radius: 8px;
+  position: relative;
+  counter-increment: arch-step;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  padding: 10px 8px;
+  border-radius: 9px;
   background: var(--surface);
   border: 1px solid var(--border);
-  font-size: 0.78rem;
+  font-size: 0.72rem;
   font-weight: 600;
   text-align: center;
   color: var(--text);
-  line-height: 1.25;
+  line-height: 1.28;
+}
+
+.arch-node::before {
+  content: "0" counter(arch-step);
+  display: block;
+  margin-bottom: 3px;
+  font-family: var(--font-mono);
+  font-size: 0.62rem;
+  font-weight: 600;
+  color: var(--teal);
+  letter-spacing: 0.05em;
+}
+
+.arch-node::after {
+  content: "→";
+  position: absolute;
+  right: -9px;
+  top: 50%;
+  transform: translateY(-50%);
+  font-size: 0.78rem;
+  font-weight: 700;
+  color: var(--teal);
+  z-index: 1;
+}
+
+.arch-node:last-child::after {
+  display: none;
 }
 
 .arch-node small {
   display: block;
   margin-top: 2px;
   font-family: var(--font-mono);
-  font-size: 0.66rem;
+  font-size: 0.61rem;
   font-weight: 400;
   color: var(--text-muted);
 }
 
 .arch-arrow {
-  color: var(--teal);
-  font-weight: 700;
-  font-size: 1rem;
+  display: none;
+}
+
+@media (max-width: 1180px) {
+  .arch-flow {
+    grid-template-columns: repeat(auto-fit, minmax(110px, 1fr));
+  }
+  .arch-node::after {
+    display: none;
+  }
 }
 
 /* ---------- Experience Timeline ---------- */
