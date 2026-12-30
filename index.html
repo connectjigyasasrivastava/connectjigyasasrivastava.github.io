@@ -1,0 +1,848 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Jigyasa Srivastava — Software Engineer &amp; CS Undergraduate</title>
+  <meta name="description" content="Portfolio of Jigyasa Srivastava — B.Tech CSE undergraduate at JIIT Noida building high-concurrency backend systems, distributed applications, and AI-powered full-stack products." />
+  <meta property="og:title" content="Jigyasa Srivastava — Software Engineer Portfolio" />
+  <meta property="og:description" content="High-concurrency backend systems, distributed apps &amp; AI/GenAI products. Creator of DropCart and RentWise. Amazon ML Summer School Trainee." />
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://connectjigyasasrivastava.github.io/" />
+  <meta property="og:image" content="https://connectjigyasasrivastava.github.io/assets/profile.jpg" />
+  <meta name="theme-color" content="#0f766e" />
+
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='16' fill='%230f172a'/%3E%3Ctext x='50%25' y='55%25' text-anchor='middle' dominant-baseline='middle' font-family='system-ui,sans-serif' font-weight='800' font-size='28' fill='%23ffffff'%3EJS%3C/text%3E%3Ccircle cx='49' cy='46' r='4' fill='%2314b8a6'/%3E%3C/svg%3E" />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500;600&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap" rel="stylesheet" />
+
+  <link rel="stylesheet" href="styles.css" />
+  <script>
+    (function () {
+      try {
+        var saved = localStorage.getItem('js-portfolio-theme');
+        if (saved === 'dark' || saved === 'light') {
+          document.documentElement.setAttribute('data-theme', saved);
+        } else if (window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches) {
+          document.documentElement.setAttribute('data-theme', 'dark');
+        }
+      } catch (e) {}
+    })();
+  </script>
+</head>
+<body>
+  <a href="#main-content" class="skip-link">Skip to main content</a>
+
+  <!-- Top Navigation -->
+  <header class="site-header" id="top">
+    <nav class="nav container" aria-label="Primary navigation">
+      <a href="#top" class="brand" aria-label="Jigyasa Srivastava Home">
+        <span class="brand-mark">JS<span class="brand-dot">.</span></span>
+        <span class="brand-name">Jigyasa Srivastava</span>
+      </a>
+
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#about">About</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#experience">Experience</a></li>
+        <li><a href="#skills">Skills</a></li>
+        <li><a href="#achievements">Achievements</a></li>
+        <li><a href="#education">Education</a></li>
+      </ul>
+
+      <div class="nav-actions">
+        <button class="icon-btn" id="themeToggle" type="button" aria-label="Toggle color theme" title="Toggle light / dark theme">
+          <svg class="icon-sun" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <circle cx="12" cy="12" r="4"></circle>
+            <path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"></path>
+          </svg>
+          <svg class="icon-moon" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path>
+          </svg>
+        </button>
+        <a href="#contact" class="btn btn-primary btn-sm nav-cta">Contact</a>
+        <button class="icon-btn mobile-menu-btn" id="mobileMenuBtn" type="button" aria-label="Open navigation menu" aria-expanded="false" aria-controls="navLinks">
+          <svg class="menu-open" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true">
+            <line x1="4" y1="7" x2="20" y2="7"></line>
+            <line x1="4" y1="12" x2="20" y2="12"></line>
+            <line x1="4" y1="17" x2="20" y2="17"></line>
+          </svg>
+          <svg class="menu-close" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true">
+            <line x1="6" y1="6" x2="18" y2="18"></line>
+            <line x1="18" y1="6" x2="6" y2="18"></line>
+          </svg>
+        </button>
+      </div>
+    </nav>
+  </header>
+
+  <main id="main-content">
+    <!-- Hero Section -->
+    <section class="hero" id="about">
+      <div class="hero-bg-grid" aria-hidden="true"></div>
+      <div class="hero-glow hero-glow-1" aria-hidden="true"></div>
+      <div class="hero-glow hero-glow-2" aria-hidden="true"></div>
+
+      <div class="container hero-grid">
+        <div class="hero-content reveal">
+          <div class="status-pill">
+            <span class="status-dot" aria-hidden="true"></span>
+            <span>Open to SDE Internships &middot; B.Tech CSE '28</span>
+          </div>
+
+          <h1 class="hero-title">
+            Hi, I&rsquo;m <span class="gradient-text">Jigyasa Srivastava</span>
+          </h1>
+
+          <p class="hero-subtitle">
+            Software Engineering enthusiast building <strong>scalable backend systems</strong>, <strong>distributed applications</strong>, and <strong>AI-powered full-stack products</strong>. Strong foundation in CS fundamentals, concurrency, and problem-solving.
+          </p>
+
+          <div class="hero-meta">
+            <span class="meta-item">
+              <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path>
+                <circle cx="12" cy="10" r="3"></circle>
+              </svg>
+              Noida, India
+            </span>
+            <span class="meta-sep" aria-hidden="true">&middot;</span>
+            <span class="meta-item">
+              <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M22 10v6M2 10l10-5 10 5-10 5z"></path>
+                <path d="M6 12v5c3 3 9 3 12 0v-5"></path>
+              </svg>
+              JIIT Noida (CGPA 8.3/10)
+            </span>
+          </div>
+
+          <div class="hero-actions">
+            <a href="#projects" class="btn btn-primary">
+              View Featured Projects
+              <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <line x1="5" y1="12" x2="19" y2="12"></line>
+                <polyline points="12 5 19 12 12 19"></polyline>
+              </svg>
+            </a>
+            <button type="button" class="btn btn-secondary" id="copyEmailHero" data-email="srivastavajigyasa11@gmail.com">
+              <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <rect x="9" y="9" width="13" height="13" rx="2" ry="2"></rect>
+                <path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"></path>
+              </svg>
+              <span>Copy Email</span>
+            </button>
+          </div>
+
+          <div class="social-row" aria-label="Profile links">
+            <a href="https://github.com/connectjigyasasrivastava" target="_blank" rel="noopener noreferrer" class="social-chip" aria-label="GitHub profile">
+              <svg viewBox="0 0 24 24" width="16" height="16" fill="currentColor" aria-hidden="true">
+                <path d="M12 0.5C5.65 0.5 0.5 5.65 0.5 12c0 5.08 3.29 9.39 7.86 10.91.58.11.79-.25.79-.55 0-.27-.01-1.17-.02-2.12-3.2.7-3.88-1.36-3.88-1.36-.52-1.33-1.28-1.68-1.28-1.68-1.05-.72.08-.7.08-.7 1.16.08 1.77 1.19 1.77 1.19 1.03 1.76 2.7 1.25 3.36.96.1-.75.4-1.25.73-1.54-2.55-.29-5.24-1.28-5.24-5.69 0-1.26.45-2.28 1.19-3.09-.12-.29-.52-1.46.11-3.05 0 0 .97-.31 3.17 1.18.92-.26 1.9-.38 2.88-.39.98.01 1.96.13 2.88.39 2.2-1.49 3.17-1.18 3.17-1.18.63 1.59.23 2.76.11 3.05.74.81 1.19 1.83 1.19 3.09 0 4.42-2.69 5.39-5.25 5.68.41.36.78 1.06.78 2.13 0 1.54-.01 2.78-.01 3.16 0 .31.21.67.8.55C20.21 21.39 23.5 17.08 23.5 12 23.5 5.65 18.35 0.5 12 0.5z"/>
+              </svg>
+              GitHub
+            </a>
+            <a href="https://www.linkedin.com/in/jigyasa-srivastava-9b6125377/" target="_blank" rel="noopener noreferrer" class="social-chip" aria-label="LinkedIn profile">
+              <svg viewBox="0 0 24 24" width="16" height="16" fill="currentColor" aria-hidden="true">
+                <path d="M20.45 20.45h-3.55v-5.57c0-1.33-.03-3.04-1.85-3.04-1.85 0-2.14 1.45-2.14 2.94v5.67H9.35V9h3.41v1.56h.05c.48-.9 1.64-1.85 3.37-1.85 3.6 0 4.27 2.37 4.27 5.45v6.29zM5.34 7.43a2.06 2.06 0 1 1 0-4.12 2.06 2.06 0 0 1 0 4.12zM7.12 20.45H3.56V9h3.56v11.45zM22.22 0H1.77C.79 0 0 .77 0 1.72v20.56C0 23.23.79 24 1.77 24h20.45c.98 0 1.78-.77 1.78-1.72V1.72C24 .77 23.2 0 22.22 0z"/>
+              </svg>
+              LinkedIn
+            </a>
+            <a href="https://leetcode.com/u/cp_fav/" target="_blank" rel="noopener noreferrer" class="social-chip" aria-label="LeetCode profile">
+              <span class="mono-dot" aria-hidden="true">LC</span>
+              LeetCode
+            </a>
+            <a href="https://codeforces.com/profile/connects" target="_blank" rel="noopener noreferrer" class="social-chip" aria-label="Codeforces profile">
+              <span class="mono-dot cf" aria-hidden="true">CF</span>
+              Codeforces
+            </a>
+          </div>
+        </div>
+
+        <div class="hero-visual reveal">
+          <div class="portrait-frame">
+            <div class="portrait-ring" aria-hidden="true"></div>
+            <div class="portrait-card">
+              <img
+                src="assets/profile.jpg"
+                alt="Portrait of Jigyasa Srivastava"
+                width="638"
+                height="800"
+                class="portrait-img"
+              />
+            </div>
+
+            <div class="float-badge float-badge-top">
+              <span class="float-icon teal" aria-hidden="true">
+                <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+                  <polyline points="22 12 18 12 15 21 9 3 6 12 2 12"></polyline>
+                </svg>
+              </span>
+              <div>
+                <div class="float-label">Peak Performance</div>
+                <div class="float-value">1,000+ req/s &middot; &lt;200ms</div>
+              </div>
+            </div>
+
+            <div class="float-badge float-badge-bottom">
+              <span class="float-icon indigo" aria-hidden="true">
+                <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+                  <polyline points="16 18 22 12 16 6"></polyline>
+                  <polyline points="8 6 2 12 8 18"></polyline>
+                </svg>
+              </span>
+              <div>
+                <div class="float-label">DSA &amp; SQL Solved</div>
+                <div class="float-value">500+ C++ &middot; 100+ SQL</div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Metrics Strip -->
+      <div class="container">
+        <div class="metrics-strip reveal">
+          <div class="metric-item">
+            <div class="metric-number"><span class="count-up" data-target="1000">1,000</span>+</div>
+            <div class="metric-label">Requests/sec sustained under k6 load test</div>
+          </div>
+          <div class="metric-item">
+            <div class="metric-number">0</div>
+            <div class="metric-label">Overselling across 1,000+ concurrent checkouts</div>
+          </div>
+          <div class="metric-item">
+            <div class="metric-number"><span class="count-up" data-target="500">500</span>+</div>
+            <div class="metric-label">DSA problems solved in C++ &amp; 100+ SQL</div>
+          </div>
+          <div class="metric-item">
+            <div class="metric-number">96.8%</div>
+            <div class="metric-label">ISC XII &middot; 8.3/10 B.Tech CSE CGPA</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Featured Projects Section -->
+    <section class="section" id="projects">
+      <div class="container">
+        <div class="section-head reveal">
+          <span class="section-eyebrow">01 / Featured Work</span>
+          <h2 class="section-title">Engineering Projects</h2>
+          <p class="section-desc">
+            Production-inspired systems designed for high concurrency, strict data isolation, and real-time AI workflows. Click any preview to inspect full resolution.
+          </p>
+        </div>
+
+        <div class="projects-stack">
+          <!-- Project 1: DropCart -->
+          <article class="project-card project-dropcart reveal">
+            <div class="project-media">
+              <button type="button" class="media-zoom-btn" data-lightbox-src="assets/dropcart.jpg" data-lightbox-caption="DropCart — Distributed E-Commerce &amp; High-Concurrency Flash-Sale Platform" aria-label="Zoom DropCart showcase image">
+                <img src="assets/dropcart.jpg" alt="DropCart smart e-commerce and flash sale platform mockup on laptop and phone" width="988" height="986" loading="lazy" />
+                <span class="zoom-pill">
+                  <svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <circle cx="11" cy="11" r="8"></circle>
+                    <line x1="21" y1="21" x2="16.65" y2="16.65"></line>
+                    <line x1="11" y1="8" x2="11" y2="14"></line>
+                    <line x1="8" y1="11" x2="14" y2="11"></line>
+                  </svg>
+                  View Preview
+                </span>
+              </button>
+            </div>
+
+            <div class="project-body">
+              <div class="project-top">
+                <span class="project-badge indigo">Distributed Systems &middot; E-Commerce</span>
+                <span class="project-kpi">Zero Oversell</span>
+              </div>
+
+              <h3 class="project-title">DropCart</h3>
+              <p class="project-tagline">Distributed E-Commerce &amp; High-Concurrency Platform</p>
+
+              <ul class="project-bullets">
+                <li>Engineered a <strong>high-concurrency commerce platform</strong> featuring <strong>flash-sale product drops</strong>, real-time inventory management, checkout, and order tracking using Java, Spring Boot, and React.</li>
+                <li>Achieved <strong>zero inventory overselling</strong> across <strong>1,000+ concurrent checkout attempts</strong> via <strong>atomic database updates, optimistic locking, and time-bound reservations</strong>; implemented <strong>idempotent checkout</strong> to prevent duplicate orders.</li>
+                <li>Load-tested with <strong>k6</strong> at <strong>500+ concurrent virtual users</strong>, sustaining <strong>1,000+ requests/sec</strong> at under <strong>200 ms p95 latency</strong>; powered by <strong>Kafka-driven async processing</strong> and <strong>Redis caching</strong>.</li>
+              </ul>
+
+              <div class="project-metrics">
+                <div class="mini-stat">
+                  <span class="mini-stat-val">500+ VUs</span>
+                  <span class="mini-stat-lbl">k6 Load Test</span>
+                </div>
+                <div class="mini-stat">
+                  <span class="mini-stat-val">1,000+ RPS</span>
+                  <span class="mini-stat-lbl">Sustained Throughput</span>
+                </div>
+                <div class="mini-stat">
+                  <span class="mini-stat-val">&lt; 200 ms</span>
+                  <span class="mini-stat-lbl">p95 Latency</span>
+                </div>
+              </div>
+
+              <div class="tag-list">
+                <span class="tag">Java</span>
+                <span class="tag">Spring Boot</span>
+                <span class="tag">React</span>
+                <span class="tag">TypeScript</span>
+                <span class="tag">PostgreSQL</span>
+                <span class="tag">Redis</span>
+                <span class="tag">Apache Kafka</span>
+                <span class="tag">AWS</span>
+                <span class="tag">k6</span>
+              </div>
+
+              <div class="project-actions">
+                <button type="button" class="btn btn-secondary btn-sm arch-toggle" aria-expanded="false" aria-controls="arch-dropcart">
+                  <svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <rect x="3" y="3" width="6" height="6" rx="1"></rect>
+                    <rect x="15" y="3" width="6" height="6" rx="1"></rect>
+                    <rect x="9" y="15" width="6" height="6" rx="1"></rect>
+                    <path d="M6 9v2a2 2 0 0 0 2 2h8a2 2 0 0 0 2-2V9M12 13v2"></path>
+                  </svg>
+                  Architecture Flow
+                </button>
+                <a href="https://github.com/connectjigyasasrivastava" target="_blank" rel="noopener noreferrer" class="btn btn-ghost btn-sm">
+                  View on GitHub
+                  <svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"></path>
+                    <polyline points="15 3 21 3 21 9"></polyline>
+                    <line x1="10" y1="14" x2="21" y2="3"></line>
+                  </svg>
+                </a>
+              </div>
+
+              <div class="arch-panel" id="arch-dropcart" hidden>
+                <div class="arch-flow" aria-label="DropCart checkout architecture flow">
+                  <div class="arch-node">React + k6 Client</div>
+                  <span class="arch-arrow" aria-hidden="true">&rarr;</span>
+                  <div class="arch-node">Spring Boot API<small>Idempotency Key</small></div>
+                  <span class="arch-arrow" aria-hidden="true">&rarr;</span>
+                  <div class="arch-node">Redis<small>Cache &amp; TTL Hold</small></div>
+                  <span class="arch-arrow" aria-hidden="true">&rarr;</span>
+                  <div class="arch-node">PostgreSQL<small>Atomic Update / Lock</small></div>
+                  <span class="arch-arrow" aria-hidden="true">&rarr;</span>
+                  <div class="arch-node">Kafka<small>Async Order Events</small></div>
+                </div>
+              </div>
+            </div>
+          </article>
+
+          <!-- Project 2: RentWise -->
+          <article class="project-card project-rentwise reveal">
+            <div class="project-media">
+              <button type="button" class="media-zoom-btn" data-lightbox-src="assets/rentwise.jpg" data-lightbox-caption="RentWise — AI-Powered Multi-Tenant Rental Housing Ecosystem" aria-label="Zoom RentWise showcase image">
+                <img src="assets/rentwise.jpg" alt="RentWise AI-powered rental housing ecosystem mockup on laptop and phone" width="978" height="982" loading="lazy" />
+                <span class="zoom-pill">
+                  <svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <circle cx="11" cy="11" r="8"></circle>
+                    <line x1="21" y1="21" x2="16.65" y2="16.65"></line>
+                    <line x1="11" y1="8" x2="11" y2="14"></line>
+                    <line x1="8" y1="11" x2="14" y2="11"></line>
+                  </svg>
+                  View Preview
+                </span>
+              </button>
+            </div>
+
+            <div class="project-body">
+              <div class="project-top">
+                <span class="project-badge teal">AI / GenAI &middot; Multi-Tenant SaaS</span>
+                <span class="project-kpi teal-kpi">RAG + PostGIS</span>
+              </div>
+
+              <h3 class="project-title">RentWise</h3>
+              <p class="project-tagline">AI-Powered Rental Housing Ecosystem</p>
+
+              <ul class="project-bullets">
+                <li>Built a <strong>multi-tenant rental ecosystem</strong> connecting tenants, landlords, brokers, and property managers with <strong>geospatial property discovery</strong>, cost comparison, roommate matching, and rental management.</li>
+                <li>Implemented <strong>tenant-level data isolation</strong> using <strong>PostgreSQL Row-Level Security (RLS)</strong>, <strong>RBAC</strong>, and <strong>PostGIS</strong>; integrated <strong>LLM APIs</strong> for intelligent property recommendations and rental agreement analysis.</li>
+                <li>Developed a <strong>Retrieval-Augmented Generation (RAG)</strong> pipeline with <strong>Spring AI, embeddings, and pgvector</strong> for context-aware document retrieval and agreement assistance; enabled real-time workflow updates via <strong>Kafka and SSE</strong>.</li>
+              </ul>
+
+              <div class="project-metrics">
+                <div class="mini-stat">
+                  <span class="mini-stat-val">4 Roles</span>
+                  <span class="mini-stat-lbl">Tenant to Manager</span>
+                </div>
+                <div class="mini-stat">
+                  <span class="mini-stat-val">RLS + RBAC</span>
+                  <span class="mini-stat-lbl">Strict Isolation</span>
+                </div>
+                <div class="mini-stat">
+                  <span class="mini-stat-val">RAG + SSE</span>
+                  <span class="mini-stat-lbl">Live AI Workflows</span>
+                </div>
+              </div>
+
+              <div class="tag-list">
+                <span class="tag">Java</span>
+                <span class="tag">Spring Boot</span>
+                <span class="tag">Spring AI</span>
+                <span class="tag">React</span>
+                <span class="tag">TypeScript</span>
+                <span class="tag">PostgreSQL</span>
+                <span class="tag">PostGIS</span>
+                <span class="tag">pgvector</span>
+                <span class="tag">Redis</span>
+                <span class="tag">Kafka</span>
+              </div>
+
+              <div class="project-actions">
+                <button type="button" class="btn btn-secondary btn-sm arch-toggle" aria-expanded="false" aria-controls="arch-rentwise">
+                  <svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <rect x="3" y="3" width="6" height="6" rx="1"></rect>
+                    <rect x="15" y="3" width="6" height="6" rx="1"></rect>
+                    <rect x="9" y="15" width="6" height="6" rx="1"></rect>
+                    <path d="M6 9v2a2 2 0 0 0 2 2h8a2 2 0 0 0 2-2V9M12 13v2"></path>
+                  </svg>
+                  RAG &amp; Data Flow
+                </button>
+                <a href="https://github.com/connectjigyasasrivastava" target="_blank" rel="noopener noreferrer" class="btn btn-ghost btn-sm">
+                  View on GitHub
+                  <svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"></path>
+                    <polyline points="15 3 21 3 21 9"></polyline>
+                    <line x1="10" y1="14" x2="21" y2="3"></line>
+                  </svg>
+                </a>
+              </div>
+
+              <div class="arch-panel" id="arch-rentwise" hidden>
+                <div class="arch-flow" aria-label="RentWise RAG and multi-tenant data flow">
+                  <div class="arch-node">React Client<small>Live SSE Updates</small></div>
+                  <span class="arch-arrow" aria-hidden="true">&rarr;</span>
+                  <div class="arch-node">Spring Boot + AI<small>RBAC &amp; RAG Chain</small></div>
+                  <span class="arch-arrow" aria-hidden="true">&rarr;</span>
+                  <div class="arch-node">PostgreSQL<small>RLS + PostGIS</small></div>
+                  <span class="arch-arrow" aria-hidden="true">&rarr;</span>
+                  <div class="arch-node">pgvector<small>Semantic Retrieval</small></div>
+                  <span class="arch-arrow" aria-hidden="true">&rarr;</span>
+                  <div class="arch-node">Kafka &rarr; SSE<small>Workflow Stream</small></div>
+                </div>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Experience Section -->
+    <section class="section section-alt" id="experience">
+      <div class="container">
+        <div class="section-head reveal">
+          <span class="section-eyebrow">02 / Experience</span>
+          <h2 class="section-title">Training &amp; Internships</h2>
+          <p class="section-desc">
+            Hands-on engineering experience spanning production data pipelines and machine learning mentorship from industry scientists.
+          </p>
+        </div>
+
+        <div class="timeline">
+          <article class="timeline-item reveal">
+            <div class="timeline-marker" aria-hidden="true"></div>
+            <div class="timeline-card">
+              <div class="timeline-head">
+                <div>
+                  <h3 class="timeline-role">Trainee</h3>
+                  <div class="timeline-org">Amazon ML Summer School</div>
+                </div>
+                <div class="timeline-meta">
+                  <span class="meta-pill">June 2026 &ndash; August 2026</span>
+                  <span class="timeline-loc">Remote</span>
+                </div>
+              </div>
+              <ul class="timeline-bullets">
+                <li>Selected from a national-level applicant pool to participate in Amazon&rsquo;s flagship machine learning summer program.</li>
+                <li>Learned core machine learning concepts, algorithm optimization, and problem-solving through expert-led sessions conducted by Amazon scientists.</li>
+              </ul>
+            </div>
+          </article>
+
+          <article class="timeline-item reveal">
+            <div class="timeline-marker marker-teal" aria-hidden="true"></div>
+            <div class="timeline-card">
+              <div class="timeline-head">
+                <div>
+                  <h3 class="timeline-role">Data Engineer Intern</h3>
+                  <div class="timeline-org">Outsource Pilot</div>
+                </div>
+                <div class="timeline-meta">
+                  <span class="meta-pill">March 2026 &ndash; May 2026</span>
+                  <span class="timeline-loc">Noida, India</span>
+                </div>
+              </div>
+              <ul class="timeline-bullets">
+                <li>Built fault-tolerant <strong>Python/SQL pipelines</strong> ingesting telecom data from 3 vendors into partitioned <strong>BigQuery</strong> datasets.</li>
+                <li>Implemented deduplication, schema validation, and automated data-quality checks to ensure reliable, consistent data processing.</li>
+              </ul>
+              <div class="tag-list compact">
+                <span class="tag">Python</span>
+                <span class="tag">SQL</span>
+                <span class="tag">BigQuery</span>
+                <span class="tag">ETL Pipelines</span>
+                <span class="tag">Data Quality</span>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Technical Skills Section -->
+    <section class="section" id="skills">
+      <div class="container">
+        <div class="section-head reveal">
+          <span class="section-eyebrow">03 / Toolkit</span>
+          <h2 class="section-title">Technical Skills</h2>
+          <p class="section-desc">
+            Filter by domain to explore my stack across backend systems, full-stack engineering, AI/GenAI, observability, and CS fundamentals.
+          </p>
+        </div>
+
+        <div class="filter-bar reveal" role="tablist" aria-label="Filter technical skills">
+          <button type="button" class="filter-btn active" role="tab" aria-selected="true" data-filter="all">All</button>
+          <button type="button" class="filter-btn" role="tab" aria-selected="false" data-filter="languages">Languages</button>
+          <button type="button" class="filter-btn" role="tab" aria-selected="false" data-filter="backend">Backend</button>
+          <button type="button" class="filter-btn" role="tab" aria-selected="false" data-filter="frontend">Frontend</button>
+          <button type="button" class="filter-btn" role="tab" aria-selected="false" data-filter="data">Databases &amp; Messaging</button>
+          <button type="button" class="filter-btn" role="tab" aria-selected="false" data-filter="cloud">Cloud &amp; DevOps</button>
+          <button type="button" class="filter-btn" role="tab" aria-selected="false" data-filter="ai">AI / GenAI</button>
+          <button type="button" class="filter-btn" role="tab" aria-selected="false" data-filter="testing">Testing &amp; Monitoring</button>
+          <button type="button" class="filter-btn" role="tab" aria-selected="false" data-filter="core">Core CS &amp; Design</button>
+        </div>
+
+        <div class="skills-grid reveal" id="skillsGrid">
+          <div class="skill-card" data-category="languages">
+            <h3 class="skill-title">Languages</h3>
+            <div class="tag-list">
+              <span class="tag">Java</span>
+              <span class="tag">C++</span>
+              <span class="tag">Python</span>
+              <span class="tag">SQL</span>
+            </div>
+          </div>
+
+          <div class="skill-card" data-category="backend">
+            <h3 class="skill-title">Backend</h3>
+            <div class="tag-list">
+              <span class="tag">Spring Boot</span>
+              <span class="tag">Spring MVC</span>
+              <span class="tag">Spring Security</span>
+              <span class="tag">Spring Data JPA</span>
+              <span class="tag">Hibernate</span>
+              <span class="tag">Maven</span>
+              <span class="tag">REST APIs</span>
+              <span class="tag">JWT</span>
+              <span class="tag">OAuth 2.0</span>
+              <span class="tag">RBAC</span>
+            </div>
+          </div>
+
+          <div class="skill-card" data-category="frontend">
+            <h3 class="skill-title">Frontend</h3>
+            <div class="tag-list">
+              <span class="tag">React.js</span>
+              <span class="tag">TypeScript</span>
+              <span class="tag">JavaScript</span>
+              <span class="tag">HTML5</span>
+              <span class="tag">CSS3</span>
+              <span class="tag">Tailwind CSS</span>
+              <span class="tag">TanStack Query</span>
+              <span class="tag">WebSockets</span>
+              <span class="tag">SSE</span>
+            </div>
+          </div>
+
+          <div class="skill-card" data-category="data">
+            <h3 class="skill-title">Databases &amp; Messaging</h3>
+            <div class="tag-list">
+              <span class="tag">PostgreSQL</span>
+              <span class="tag">Redis</span>
+              <span class="tag">Apache Kafka</span>
+              <span class="tag">Flyway</span>
+              <span class="tag">PostGIS</span>
+              <span class="tag">pgvector</span>
+            </div>
+          </div>
+
+          <div class="skill-card" data-category="cloud">
+            <h3 class="skill-title">Cloud &amp; DevOps</h3>
+            <div class="tag-list">
+              <span class="tag">AWS</span>
+              <span class="tag">Docker</span>
+              <span class="tag">Docker Compose</span>
+              <span class="tag">Nginx</span>
+              <span class="tag">Git</span>
+              <span class="tag">GitHub Actions</span>
+              <span class="tag">CI/CD</span>
+            </div>
+          </div>
+
+          <div class="skill-card" data-category="ai">
+            <h3 class="skill-title">AI / GenAI</h3>
+            <div class="tag-list">
+              <span class="tag">Spring AI</span>
+              <span class="tag">LLM APIs</span>
+              <span class="tag">RAG</span>
+              <span class="tag">Embeddings</span>
+              <span class="tag">Vector Search</span>
+              <span class="tag">Semantic Search</span>
+              <span class="tag">Function Calling</span>
+              <span class="tag">Structured Outputs</span>
+            </div>
+          </div>
+
+          <div class="skill-card" data-category="testing">
+            <h3 class="skill-title">Testing &amp; Monitoring</h3>
+            <div class="tag-list">
+              <span class="tag">JUnit 5</span>
+              <span class="tag">Mockito</span>
+              <span class="tag">Testcontainers</span>
+              <span class="tag">k6</span>
+              <span class="tag">Spring Boot Actuator</span>
+              <span class="tag">Micrometer</span>
+              <span class="tag">Prometheus</span>
+              <span class="tag">Grafana</span>
+              <span class="tag">OpenTelemetry</span>
+            </div>
+          </div>
+
+          <div class="skill-card skill-card-wide" data-category="core">
+            <h3 class="skill-title">Core CS &amp; System Design</h3>
+            <div class="tag-list">
+              <span class="tag">DSA</span>
+              <span class="tag">OOP</span>
+              <span class="tag">DBMS</span>
+              <span class="tag">OS</span>
+              <span class="tag">CN</span>
+              <span class="tag">Concurrency</span>
+              <span class="tag">Java ExecutorService</span>
+              <span class="tag">Multithreading</span>
+              <span class="tag">Distributed Systems</span>
+              <span class="tag">Transactions</span>
+              <span class="tag">Caching</span>
+              <span class="tag">Rate Limiting</span>
+              <span class="tag">Idempotency</span>
+              <span class="tag">Event-Driven Architecture</span>
+              <span class="tag">HLD</span>
+              <span class="tag">LLD</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Achievements & Leadership -->
+    <section class="section section-alt" id="achievements">
+      <div class="container">
+        <div class="section-head reveal">
+          <span class="section-eyebrow">04 / Recognition &amp; Leadership</span>
+          <h2 class="section-title">Achievements &amp; Community</h2>
+          <p class="section-desc">
+            Competitive programming milestones, hackathon wins, and campus leadership initiatives.
+          </p>
+        </div>
+
+        <div class="bento-grid">
+          <article class="bento-card bento-accent reveal">
+            <div class="bento-icon teal" aria-hidden="true">
+              <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M6 9H4.5a2.5 2.5 0 0 1 0-5H6"></path>
+                <path d="M18 9h1.5a2.5 2.5 0 0 0 0-5H18"></path>
+                <path d="M4 22h16"></path>
+                <path d="M10 14.66V17c0 .55-.47.98-.97 1.21C7.85 18.75 7 20.24 7 22"></path>
+                <path d="M14 14.66V17c0 .55.47.98.97 1.21C16.15 18.75 17 20.24 17 22"></path>
+                <path d="M18 2H6v7a6 6 0 0 0 12 0V2Z"></path>
+              </svg>
+            </div>
+            <h3 class="bento-title">Top Female Performer Award</h3>
+            <p class="bento-text">Recognized at the Coding Contest organised by the <strong>JIIT Knuth Programming Hub</strong> for standout algorithmic performance.</p>
+          </article>
+
+          <article class="bento-card reveal">
+            <div class="bento-icon indigo" aria-hidden="true">
+              <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"></polygon>
+              </svg>
+            </div>
+            <h3 class="bento-title">Winner, HackTheFuture 2025</h3>
+            <p class="bento-text">Secured first place among competing engineering teams with end-to-end product execution and technical impact.</p>
+          </article>
+
+          <article class="bento-card reveal">
+            <div class="bento-icon rose" aria-hidden="true">
+              <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <circle cx="12" cy="8" r="7"></circle>
+                <polyline points="8.21 13.89 7 23 12 20 17 23 15.79 13.88"></polyline>
+              </svg>
+            </div>
+            <h3 class="bento-title">WomenWhoMaster 2026</h3>
+            <p class="bento-text">Represented <strong>JIIT</strong> at the global <strong>Guinness World Records</strong> event celebrating women engineers and technologists.</p>
+          </article>
+
+          <article class="bento-card bento-span-2 reveal">
+            <div class="bento-head-row">
+              <div class="bento-icon teal" aria-hidden="true">
+                <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <polyline points="16 18 22 12 16 6"></polyline>
+                  <polyline points="8 6 2 12 8 18"></polyline>
+                </svg>
+              </div>
+              <div class="cp-links">
+                <a href="https://leetcode.com/u/cp_fav/" target="_blank" rel="noopener noreferrer" class="text-link">LeetCode &rarr;</a>
+                <a href="https://codeforces.com/profile/connects" target="_blank" rel="noopener noreferrer" class="text-link">Codeforces &rarr;</a>
+              </div>
+            </div>
+            <h3 class="bento-title">Competitive Programming &amp; Problem Solving</h3>
+            <p class="bento-text">Solved <strong>500+ DSA problems</strong> in C++ and <strong>100+ SQL problems</strong> across platforms, with consistent contest participation.</p>
+            <div class="cp-stats">
+              <div class="cp-stat">
+                <span class="cp-num">1467</span>
+                <span class="cp-lbl">Peak LeetCode Rating</span>
+              </div>
+              <div class="cp-stat">
+                <span class="cp-num">1100</span>
+                <span class="cp-lbl">Peak Codeforces Rating</span>
+              </div>
+              <div class="cp-stat">
+                <span class="cp-num">600+</span>
+                <span class="cp-lbl">Total DSA + SQL Solved</span>
+              </div>
+            </div>
+          </article>
+
+          <article class="bento-card reveal">
+            <div class="bento-icon indigo" aria-hidden="true">
+              <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"></path>
+                <circle cx="9" cy="7" r="4"></circle>
+                <path d="M23 21v-2a4 4 0 0 0-3-3.87"></path>
+                <path d="M16 3.13a4 4 0 0 1 0 7.75"></path>
+              </svg>
+            </div>
+            <h3 class="bento-title">Campus Leadership</h3>
+            <ul class="mini-list">
+              <li><strong>Student Placement Coordinator</strong>, JIIT Noida</li>
+              <li><strong>Community Coordinator</strong>, Google Developer Groups (GDG)</li>
+            </ul>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Education Section -->
+    <section class="section" id="education">
+      <div class="container">
+        <div class="section-head reveal">
+          <span class="section-eyebrow">05 / Academics</span>
+          <h2 class="section-title">Education</h2>
+        </div>
+
+        <div class="edu-grid">
+          <article class="edu-card reveal">
+            <div class="edu-top">
+              <span class="edu-years">2024 &ndash; 2028 (Expected)</span>
+              <span class="edu-score">CGPA: 8.3 / 10</span>
+            </div>
+            <h3 class="edu-school">Jaypee Institute of Information Technology (JIIT)</h3>
+            <p class="edu-degree">Bachelor of Technology in Computer Science &amp; Engineering</p>
+            <p class="edu-loc">Noida, India</p>
+          </article>
+
+          <article class="edu-card reveal">
+            <div class="edu-top">
+              <span class="edu-years">High School</span>
+              <span class="edu-score">ISC XII: 96.8% &middot; ICSE X: 93%</span>
+            </div>
+            <h3 class="edu-school">St. John&rsquo;s School</h3>
+            <p class="edu-degree">State-level Mathematics &amp; Computer Science Olympiad competitor</p>
+            <p class="edu-loc">Jaunpur, India</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section class="section contact-section" id="contact">
+      <div class="container">
+        <div class="contact-card reveal">
+          <div class="contact-copy">
+            <span class="section-eyebrow light">06 / Get in Touch</span>
+            <h2 class="contact-title">Let&rsquo;s build something scalable together.</h2>
+            <p class="contact-desc">
+              I&rsquo;m actively exploring <strong>Software Engineering Internships</strong>, backend/full-stack collaborations, and interesting distributed systems or AI/GenAI projects.
+            </p>
+            <div class="contact-details">
+              <a href="mailto:srivastavajigyasa11@gmail.com" class="contact-line">
+                <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"></path>
+                  <polyline points="22,6 12,13 2,6"></polyline>
+                </svg>
+                srivastavajigyasa11@gmail.com
+              </a>
+              <a href="tel:+919044349399" class="contact-line">
+                <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"></path>
+                </svg>
+                +91 9044349399
+              </a>
+            </div>
+          </div>
+
+          <div class="contact-actions">
+            <a href="mailto:srivastavajigyasa11@gmail.com" class="btn btn-light">
+              Send an Email
+              <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <line x1="22" y1="2" x2="11" y2="13"></line>
+                <polygon points="22 2 15 22 11 13 2 9 22 2"></polygon>
+              </svg>
+            </a>
+            <button type="button" class="btn btn-outline-light" id="copyEmailFooter" data-email="srivastavajigyasa11@gmail.com">
+              Copy Email Address
+            </button>
+            <div class="contact-links">
+              <a href="https://www.linkedin.com/in/jigyasa-srivastava-9b6125377/" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+              <span>&middot;</span>
+              <a href="https://github.com/connectjigyasasrivastava" target="_blank" rel="noopener noreferrer">GitHub</a>
+              <span>&middot;</span>
+              <a href="https://leetcode.com/u/cp_fav/" target="_blank" rel="noopener noreferrer">LeetCode</a>
+              <span>&middot;</span>
+              <a href="https://codeforces.com/profile/connects" target="_blank" rel="noopener noreferrer">Codeforces</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p>&copy; 2026 Jigyasa Srivastava &middot; Built for GitHub Pages</p>
+      <a href="#top" class="back-to-top">Back to top &uarr;</a>
+    </div>
+  </footer>
+
+  <!-- Lightbox Modal -->
+  <div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-labelledby="lightboxCaption" hidden>
+    <div class="lightbox-backdrop" id="lightboxBackdrop"></div>
+    <div class="lightbox-content">
+      <button type="button" class="lightbox-close" id="lightboxClose" aria-label="Close image preview">
+        <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true">
+          <line x1="6" y1="6" x2="18" y2="18"></line>
+          <line x1="18" y1="6" x2="6" y2="18"></line>
+        </svg>
+      </button>
+      <img id="lightboxImg" src="" alt="" />
+      <p class="lightbox-caption" id="lightboxCaption"></p>
+    </div>
+  </div>
+
+  <!-- Toast Notification -->
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <script src="script.js"></script>
+</body>
+</html>
